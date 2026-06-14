@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SchuldenbringerFI GmbH | Finanzberatung Oldenburg</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:#ff1493;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(
+        rgba(255,20,147,0.92),
+        rgba(255,20,147,0.85)
+    );
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#ffd700;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 8%;
+}
+
+h2{
+    color:#ff1493;
+    margin-bottom:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border:2px solid #ffd700;
+    border-radius:10px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.about{
+    background:#fff7cc;
+    border-radius:12px;
+    padding:40px;
+}
+
+.contact{
+    background:#ff1493;
+    color:white;
+}
+
+.contact form{
+    max-width:600px;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:6px;
+}
+
+button{
+    background:#ffd700;
+    border:none;
+    padding:15px 25px;
+    font-weight:bold;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.small{
+    font-size:14px;
+    margin-top:10px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        SchuldenbringerFI GmbH
+    </div>
+
+    <nav>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ueber">Über Uns</a>
+        <a href="#kontakt">Kontakt</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h1>Finanzberatung in Oldenburg</h1>
+
+    <p>
+        Willkommen bei der SchuldenbringerFI GmbH.
+        Wir beraten Menschen rund um ihre Finanzen,
+        unterstützen bei finanziellen Entscheidungen
+        und helfen dabei, finanzielle Ziele strukturiert
+        zu planen.
+    </p>
+
+    <a href="#kontakt" class="btn">
+        Kostenloses Erstgespräch
+    </a>
+
+</section>
+
+<section id="leistungen">
+
+    <h2>Unsere Leistungen</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Finanzberatung</h3>
+            <p>
+                Individuelle Beratung zu persönlichen
+                Finanzfragen.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Vermögensplanung</h3>
+            <p>
+                Unterstützung beim langfristigen
+                Vermögensaufbau.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Budgetplanung</h3>
+            <p>
+                Strukturierung und Planung
+                der persönlichen Finanzen.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Persönliche Betreuung</h3>
+            <p>
+                Individuelle Lösungen statt
+                standardisierter Konzepte.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="ueber">
+
+    <div class="about">
+
+        <h2>Über die SchuldenbringerFI GmbH</h2>
+
+        <p>
+            Die SchuldenbringerFI GmbH mit Sitz in Oldenburg
+            begleitet Menschen bei finanziellen Entscheidungen.
+            Unser Ziel ist es, Finanzthemen verständlich
+            zu erklären und individuelle Lösungen zu entwickeln.
+        </p>
+
+        <br>
+
+        <p>
+            Transparenz, persönliche Betreuung
+            und langfristige Zusammenarbeit
+            stehen bei uns im Mittelpunkt.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Warum Kunden uns wählen</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Persönlich</h3>
+            <p>Direkter Ansprechpartner.</p>
+        </div>
+
+        <div class="card">
+            <h3>Transparent</h3>
+            <p>Klare und verständliche Beratung.</p>
+        </div>
+
+        <div class="card">
+            <h3>Verlässlich</h3>
+            <p>Langfristige Betreuung.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="kontakt">
+
+    <h2>Kontakt</h2>
+
+    <p>
+        Vereinbaren Sie ein unverbindliches Gespräch.
+    </p>
+
+    <br>
+
+    <form>
+
+        <input type="text" placeholder="Name">
+
+        <input type="email" placeholder="E-Mail">
+
+        <input type="text" placeholder="Telefon">
+
+        <textarea rows="6"
+        placeholder="Ihre Nachricht"></textarea>
+
+        <button type="submit">
+            Anfrage senden
+        </button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <h3>SchuldenbringerFI GmbH</h3>
+
+    <p>Oldenburg</p>
+
+    <p>Telefon: 016767676767</p>
+
+    <p>E-Mail: cockischuldenbringer@gmail.com</p>
+
+    <p class="small">
+        Impressum | Datenschutz
+    </p>
+
+    <p class="small">
+        © 2026 SchuldenbringerFI GmbH
+    </p>
+
+</footer>
+
+</body>
+</html>
